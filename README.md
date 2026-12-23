@@ -29,12 +29,12 @@ of these commits stops the publish until it is replaced with `--adopt`.
 
 ## GitHub Pages
 
-| Setting       | Value                                                                        |
-|---------------|------------------------------------------------------------------------------|
-| Source        | Deploy from a branch: `gh-pages`, `/ (root)`                                 |
-| Custom domain | `lpc.aitormartinez.com`, with Enforce HTTPS                                  |
-| DNS           | `lpc` CNAME to `aitor-martinez-rodriguez.github.io`, DNS only, in Terraform  |
-| Deploy key    | Write access, made in Terraform, held by the workspace as `PAGES_DEPLOY_KEY` |
+| Setting       | Value                                                                            |
+|---------------|----------------------------------------------------------------------------------|
+| Source        | Deploy from a branch: `gh-pages`, `/ (root)`                                     |
+| Custom domain | `lpc.aitormartinez.com`, with Enforce HTTPS                                      |
+| DNS           | `lpc` CNAME to `aitor-martinez-rodriguez.github.io`, DNS only, in Terraform      |
+| Deploy key    | Write access, made in Terraform, held by the workspace as `GIT_PAGES_DEPLOY_KEY` |
 
 The deploy key, its secret and the DNS records live in `innki-tech/iac-terraform`
 (root `aitor-martinez`).
