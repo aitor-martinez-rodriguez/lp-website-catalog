@@ -24,20 +24,23 @@ The source is the private workspace `aitor-martinez-rodriguez/lp-website-workspa
 Its build workflow runs `tools/scripts/publish-pages.mjs` from
 `innki-tech/lp-website-tools`, which replaces `gh-pages` with a single commit
 holding the catalog plus `CNAME`, `.nojekyll`, `build.json` and `404.html`. A
-hand edit on `gh-pages` is lost on the next publish, and a tip that is not one
-of these commits stops the publish until it is replaced with `--adopt`.
+hand edit on `gh-pages` is lost on the next publish, and a tip without
+`.nojekyll` or without a `CNAME` naming the domain stops the publish until it
+is replaced with `--adopt`.
 
 ## GitHub Pages
 
 | Setting       | Value                                                                            |
 |---------------|----------------------------------------------------------------------------------|
-| Source        | Deploy from a branch: `gh-pages`, `/ (root)`                                     |
-| Custom domain | `lpc.aitormartinez.com`, with Enforce HTTPS                                      |
+| Source        | Deploy from a branch: `gh-pages`, `/ (root)`, in Terraform                       |
+| Custom domain | `lpc.aitormartinez.com`, in Terraform; Enforce HTTPS ticked by hand              |
 | DNS           | `lpc` CNAME to `aitor-martinez-rodriguez.github.io`, DNS only, in Terraform      |
 | Deploy key    | Write access, made in Terraform, held by the workspace as `GIT_PAGES_DEPLOY_KEY` |
 
-The deploy key, its secret and the DNS records live in `innki-tech/iac-terraform`
-(root `aitor-martinez`).
+The Pages site, the deploy key, its secret and the DNS records live in
+`innki-tech/iac-terraform` (root `aitor-martinez`). In this repository's
+Settings, Pages, change only Enforce HTTPS: Terraform sets the custom domain,
+and it would neither see nor undo a change to the source.
 
 ## Publishing
 
