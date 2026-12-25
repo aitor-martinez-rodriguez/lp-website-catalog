@@ -1,0 +1,252 @@
+{
+  "schemaVersion": 5,
+  "workspace": "aitor-martinez",
+  "theme": {
+    "fonts": [
+      "<link rel=\"preconnect\" href=\"https://fonts.googleapis.com\" />",
+      "<link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin />",
+      "<link href=\"https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&display=swap\" rel=\"stylesheet\" />"
+    ]
+  },
+  "workspaceTheme": {
+    "name": "Aitor Martínez",
+    "url": "https://www.aitormartinez.com",
+    "scheme": "dark",
+    "title": {
+      "family": "'Begum', Georgia, 'Times New Roman', serif",
+      "weight": 400,
+      "spacing": "0"
+    },
+    "accent": "#D5A664",
+    "vars": {
+      "--ink": "#281730",
+      "--ink-2": "#3E1956",
+      "--ink-3": "#3E1956",
+      "--paper": "#FFFFFF",
+      "--paper-2": "#C2AFCE",
+      "--mute": "#C2AFCE",
+      "--silver": "#F3EDF7",
+      "--white": "#FFFFFF",
+      "--line": "rgba(194, 175, 206, 0.32)",
+      "--line-2": "rgba(194, 175, 206, 0.48)",
+      "--bg-card": "#3E1956",
+      "--serif": "'Begum', Georgia, 'Times New Roman', serif",
+      "--sans": "'Geist', 'Helvetica Neue', Arial, sans-serif",
+      "--accent": "#D5A664"
+    },
+    "logo": "brands/aitor-martinez/assets/logos/logo-aitor-martinez-imagotipo-negativo.svg",
+    "logoWordmark": true,
+    "logoHeight": 32,
+    "mark": null,
+    "markOn": null,
+    "favicon": "brands/aitor-martinez/assets/favicons/favicon-32.png",
+    "appleIcon": "brands/aitor-martinez/assets/favicons/favicon-180.png",
+    "fonts": [
+      "<link rel=\"preconnect\" href=\"https://fonts.googleapis.com\" />",
+      "<link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin />",
+      "<link href=\"https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&display=swap\" rel=\"stylesheet\" />"
+    ]
+  },
+  "portal": {
+    "title": "Catálogo",
+    "hide": [],
+    "recent": 8,
+    "home": "brands",
+    "collections": {
+      "landings": {
+        "label": "Landings",
+        "singular": "Landing",
+        "order": 1
+      },
+      "websites": {
+        "label": "Websites",
+        "singular": "Website",
+        "order": 2
+      }
+    },
+    "footer": {
+      "text": "© {year} {name}. Todos los Derechos Reservados.",
+      "credit": true,
+      "support": null
+    }
+  },
+  "clients": [],
+  "brands": [
+    {
+      "id": "aitor-martinez",
+      "name": "Aitor Martínez",
+      "client": null,
+      "accent": "#D5A664",
+      "markAccent": "#D5A664",
+      "scheme": "dark",
+      "monogram": "AM",
+      "wordmark": {
+        "src": "brands/aitor-martinez/assets/logos/logo-aitor-martinez-imagotipo-negativo.svg",
+        "height": 32
+      },
+      "bar": {
+        "mark": false,
+        "logo": true,
+        "text": false
+      },
+      "title": {
+        "family": "'Begum', Georgia, 'Times New Roman', serif",
+        "weight": 400,
+        "spacing": "0"
+      },
+      "logo": "brands/aitor-martinez/assets/logos/logo-aitor-martinez-isotipo.svg",
+      "logoOn": "tile",
+      "cardLogo": "brands/aitor-martinez/assets/favicons/favicon-180.png",
+      "cardLogoOn": "tile",
+      "favicon": "brands/aitor-martinez/assets/favicons/favicon-32.png",
+      "appleIcon": "brands/aitor-martinez/assets/favicons/favicon-180.png",
+      "fontLinks": [
+        "<link rel=\"preconnect\" href=\"https://fonts.googleapis.com\" />",
+        "<link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin />",
+        "<link href=\"https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&display=swap\" rel=\"stylesheet\" />"
+      ],
+      "designSystemHref": null,
+      "collapsedGroups": [],
+      "vars": {
+        "--ink": "#281730",
+        "--ink-2": "#3E1956",
+        "--ink-3": "#3E1956",
+        "--paper": "#FFFFFF",
+        "--paper-2": "#C2AFCE",
+        "--mute": "#C2AFCE",
+        "--silver": "#F3EDF7",
+        "--white": "#FFFFFF",
+        "--line": "rgba(194, 175, 206, 0.32)",
+        "--line-2": "rgba(194, 175, 206, 0.48)",
+        "--bg-card": "#3E1956",
+        "--accent-text": "#D5A664",
+        "--tag-landings": "#C2AFCE",
+        "--tag-websites": "#D5A664",
+        "--filter-on-bg": "rgba(194, 175, 206, 0.16)",
+        "--accent": "#D5A664",
+        "--serif": "'Begum', Georgia, 'Times New Roman', serif",
+        "--sans": "'Geist', 'Helvetica Neue', Arial, sans-serif"
+      }
+    }
+  ],
+  "collections": [
+    "websites"
+  ],
+  "pages": [
+    {
+      "brand": "aitor-martinez",
+      "collection": "websites",
+      "slug": "inicio",
+      "route": "/",
+      "target": "ghl",
+      "publicHref": null,
+      "folder": null,
+      "title": "Inicio",
+      "group": "Portfolio",
+      "subgroup": null,
+      "order": 110,
+      "groupRank": 110,
+      "description": "Aitor Martínez, exnadador olímpico, graduado en Psicología y facilitador de la energía Kundalini. Mentorías individuales para reconocer, integrar y expresar tu potencial.",
+      "thumbnail": "assets/aitor-martinez/aitor-martinez-og.jpg",
+      "parentId": "6b21e64008b5b4cd19b2e776",
+      "previewHref": "aitor-martinez/websites/inicio/index.html",
+      "pasteHref": "aitor-martinez/websites/inicio/paste.html",
+      "variants": [],
+      "tags": [],
+      "status": "live",
+      "contentUpdatedAt": "2026-12-21T16:14:11+01:00"
+    },
+    {
+      "brand": "aitor-martinez",
+      "collection": "websites",
+      "slug": "aviso-legal",
+      "route": "/aviso-legal",
+      "target": "ghl",
+      "publicHref": null,
+      "folder": null,
+      "title": "Aviso Legal",
+      "group": "Legal",
+      "subgroup": null,
+      "order": 190,
+      "groupRank": 190,
+      "description": "Aviso Legal de aitormartinez.com: datos del titular y condiciones de uso del sitio web.",
+      "thumbnail": null,
+      "parentId": "6b2dd0ce666e534257b2805d",
+      "previewHref": "aitor-martinez/websites/aviso-legal/index.html",
+      "pasteHref": "aitor-martinez/websites/aviso-legal/paste.html",
+      "variants": [],
+      "tags": [],
+      "status": "live",
+      "contentUpdatedAt": "2026-12-23T01:02:12+01:00"
+    },
+    {
+      "brand": "aitor-martinez",
+      "collection": "websites",
+      "slug": "politica-de-privacidad",
+      "route": "/politica-de-privacidad",
+      "target": "ghl",
+      "publicHref": null,
+      "folder": null,
+      "title": "Política de Privacidad",
+      "group": "Legal",
+      "subgroup": null,
+      "order": 191,
+      "groupRank": 190,
+      "description": "Política de Privacidad de aitormartinez.com: cómo trato tus datos personales, con qué finalidad y cuáles son tus derechos.",
+      "thumbnail": null,
+      "parentId": "6b2dd0ce2af8f74da2fe8f4d",
+      "previewHref": "aitor-martinez/websites/politica-de-privacidad/index.html",
+      "pasteHref": "aitor-martinez/websites/politica-de-privacidad/paste.html",
+      "variants": [],
+      "tags": [],
+      "status": "live",
+      "contentUpdatedAt": "2026-12-23T01:02:12+01:00"
+    },
+    {
+      "brand": "aitor-martinez",
+      "collection": "websites",
+      "slug": "politica-de-cookies",
+      "route": "/politica-de-cookies",
+      "target": "ghl",
+      "publicHref": null,
+      "folder": null,
+      "title": "Política de Cookies",
+      "group": "Legal",
+      "subgroup": null,
+      "order": 192,
+      "groupRank": 190,
+      "description": "Política de Cookies de aitormartinez.com: qué Cookies usa este sitio web y cómo puedes gestionarlas.",
+      "thumbnail": null,
+      "parentId": "6b2dd0ce0d9ed86d4b0f347e",
+      "previewHref": "aitor-martinez/websites/politica-de-cookies/index.html",
+      "pasteHref": "aitor-martinez/websites/politica-de-cookies/paste.html",
+      "variants": [],
+      "tags": [],
+      "status": "live",
+      "contentUpdatedAt": "2026-12-23T01:02:12+01:00"
+    },
+    {
+      "brand": "aitor-martinez",
+      "collection": "websites",
+      "slug": "estado",
+      "route": "/estado",
+      "target": "ghl",
+      "publicHref": null,
+      "folder": null,
+      "title": "Páginas de Estado",
+      "group": "Sistema",
+      "subgroup": null,
+      "order": 900,
+      "groupRank": 900,
+      "description": "Página de estado de Aitor Martínez: la página que buscas no está disponible.",
+      "thumbnail": null,
+      "parentId": "6b21e6409de3cd8274aecd90",
+      "previewHref": "aitor-martinez/websites/estado/index.html",
+      "pasteHref": "aitor-martinez/websites/estado/paste.html",
+      "variants": [],
+      "tags": [],
+      "status": "live",
+      "contentUpdatedAt": "2026-12-21T16:14:11+01:00"
+    }
+  ]
+}
